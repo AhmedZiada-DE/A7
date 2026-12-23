@@ -1,0 +1,167 @@
+/* What's For Dinner colour theme. Load AFTER bootstrap.min.css (v6 alpha). */
+
+:root {
+    /* 1. Palette: what the colour IS. Only :root refers to these. */
+    --wfd-orange-50: #fff7ed;
+    --wfd-orange-100: #ffedd4;
+    --wfd-orange-200: #ffd6a7;
+    --wfd-orange-300: #ffb86a;
+    --wfd-orange-500: #ff6900;
+    --wfd-orange-600: #f54a00;
+    --wfd-orange-700: #ca3500;
+    --wfd-red-500: #fb2c36;
+    --wfd-yellow-50: #fefce8;
+    --wfd-yellow-400: #fdc700;
+
+    /* 2. Roles: what the colour DOES. These are Bootstrap's own tokens. */
+    --bs-primary-base: var(--wfd-orange-500);
+    --bs-primary-bg: var(--wfd-orange-500);
+    /* solid fills */
+    --bs-primary-bg-subtle: var(--wfd-orange-100);
+    /* soft buttons */
+    --bs-primary-bg-muted: var(--wfd-orange-200);
+    --bs-primary-fg: var(--wfd-orange-600);
+    /* orange text and icons */
+    --bs-primary-fg-emphasis: var(--wfd-orange-700);
+    --bs-primary-border: var(--wfd-orange-300);
+    --bs-primary-focus-ring: rgb(255 105 0 / 0.5);
+
+    /* --bs-success-bg-subtle: #dbfce7;
+  --bs-success-fg: #008236;
+  --bs-success-fg-emphasis: #008236; */
+    --bs-info-bg-subtle: #dbeafe;
+    --bs-info-fg: #1447e6;
+    --bs-info-fg-emphasis: #1447e6;
+
+    /* Neutrals */
+    --bs-fg-body: #101828;
+    /* headings */
+    --bs-fg-2: #364153;
+    /* ingredient text */
+    --bs-fg-3: #4a5565;
+    /* subtitle */
+    --bs-fg-4: #6a7282;
+    /* inactive tabs, captions */
+    --bs-border-color: #e5e7eb;
+
+    /* Roles Bootstrap has no name for */
+    --wfd-page-bg: linear-gradient(135deg, var(--wfd-orange-50), var(--wfd-yellow-50));
+    --wfd-brand-gradient: linear-gradient(90deg, var(--wfd-orange-500), var(--wfd-red-500));
+    --wfd-rating: var(--wfd-yellow-400);
+
+}
+
+body {
+    background: linear-gradient(135deg, #fff7ed, #fefce8);
+}
+
+.nav-logo {
+    width: 2.8rem;
+    height: 2.8rem;
+    border-radius: 50%;
+    color: #fff;
+    background-image: linear-gradient(to right, var(--wfd-orange-500), var(--wfd-red-500));
+}
+
+.nav-btns a.hover-org,
+a.hover-org,
+.collapse a {
+    color: var(--bs-fg-2, #364153);
+}
+
+.hover-org:hover,
+a.hover-org:hover {
+    color: var(--wfd-orange-500);
+}
+
+.nav-prof-img {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    border: 1px solid var(--wfd-orange-500);
+}
+
+nav {
+    /* border-bottom: 1px solid var(--wfd-orange-100); */
+    box-shadow: 0 1px #ff6a0021;
+}
+
+div.collapse {
+    border-top: 1px solid var(--wfd-orange-100);
+}
+
+.img-recipe-cont {
+    height: 90vh;
+    overflow: hidden;
+}
+
+.body-recipe {
+    border-radius: 1.5rem;
+    overflow: hidden;
+    background-color: #fff;
+    padding: 0;
+    min-height: calc(100vh - 5rem);
+    max-width: 1250px;
+}
+.mx-h{
+    max-height: calc(100vh - 5rem);
+}
+.c-orange {
+    color: var(--wfd-orange-500);
+}
+
+.body-recipe>.row {
+    height: 100%;
+}
+
+.recipe-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transform-origin: center;
+}
+#myTab button {
+    padding-bottom: 10px;
+}
+#myTab button:hover {
+    color:#1044ab;
+}
+#myTab button.active {
+    color: var(--wfd-orange-500);
+    border-bottom: 2px solid var(--wfd-orange-500);
+}
+
+.btn-gradient-x {
+    background-image: linear-gradient(to right, var(--wfd-orange-500), var(--wfd-red-500))
+}
+
+
+.max-width-needed {
+    width: 100%;
+    max-width: 1250px;
+    margin-inline: auto;
+    /* padding-inline: 16px; */
+}
+
+
+
+@media (min-width: 992px) {
+    .tab-content {
+        height: 300px;
+        overflow-y: auto;
+        overflow-x:hidden;
+        scrollbar-width: thin;
+        scrollbar-color: #ff7b0066 #fff5e6;
+    }
+
+    /* Why is my scrollbar on the outside?? */
+    .recipe-container {
+    height: 90vh;
+    overflow-y: auto;
+    overflow-x:hidden;
+    scrollbar-width: thin;
+    scrollbar-color: #ff7b0064 #fff5e6;
+    
+}
+}
